@@ -1,0 +1,113 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-16 02:41:01,281 [    INFO] Validating 84 files
+2026-12-16 02:41:13,663 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:14,407 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:14,736 [    INFO] [1/84] sub-Mfa201030/sub-Mfa201030_ses-sess-201030_obj-yd3b19_icephys.nwb: OK
+2026-12-16 02:41:14,786 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:15,385 [    INFO] [2/84] sub-Mfa201030/sub-Mfa201030_ses-sess-201030_obj-1t919ap_icephys.nwb: OK
+2026-12-16 02:41:15,468 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:15,568 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:15,591 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:15,737 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:15,744 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:15,881 [    INFO] [3/84] sub-Mfa201030/sub-Mfa201030_ses-sess-201030_obj-n29ivo_icephys.nwb: OK
+2026-12-16 02:41:16,397 [    INFO] [4/84] sub-Mfa201030/sub-Mfa201030_ses-sess-201030_obj-x2i11w_icephys.nwb: OK
+2026-12-16 02:41:16,546 [    INFO] [5/84] sub-Mfa201030/sub-Mfa201030_ses-sess-201030_obj-mhbl1b_icephys.nwb: OK
+2026-12-16 02:41:16,612 [    INFO] [6/84] sub-Mfa210403/sub-Mfa210403_ses-Sess250403AS_obj-1wplqqi_icephys.nwb: OK
+2026-12-16 02:41:16,791 [    INFO] [7/84] sub-Mfa210403/sub-Mfa210403_ses-Sess250403AS_obj-1liyekt_icephys.nwb: OK
+2026-12-16 02:41:16,871 [    INFO] [8/84] sub-Mfa210403/sub-Mfa210403_ses-Sess250403AS_obj-mj6gor_icephys.nwb: OK
+2026-12-16 02:41:18,495 [    INFO] [9/84] sub-Mfa210403/sub-Mfa210403_ses-Sess250403AS_obj-1hy08yq_icephys.nwb: OK
+2026-12-16 02:41:18,893 [    INFO] [10/84] sub-Mfa210403/sub-Mfa210403_ses-Sess250403AS_obj-f3z9bv_icephys.nwb: OK
+2026-12-16 02:41:19,337 [    INFO] [11/84] sub-Mfa210403/sub-Mfa210403_ses-Sess250403AS_obj-nfq9hp_icephys.nwb: OK
+2026-12-16 02:41:19,902 [    INFO] [12/84] sub-Mfa210403/sub-Mfa210403_ses-Sess250403AS_obj-ku2uls_icephys.nwb: OK
+2026-12-16 02:41:20,431 [    INFO] [13/84] sub-Mfa210403/sub-Mfa210403_ses-Sess250403AS_obj-1w2fe2k_icephys.nwb: OK
+2026-12-16 02:41:20,638 [    INFO] [14/84] sub-Mfa210403/sub-Mfa210403_ses-Sess250403AS_obj-a13tyq_icephys.nwb: OK
+2026-12-16 02:41:20,679 [    INFO] [15/84] sub-Mfa210403/sub-Mfa210403_ses-Sess250403AS_obj-123f7yh_icephys.nwb: OK
+2026-12-16 02:41:20,885 [    INFO] [16/84] sub-Mfa210403/sub-Mfa210403_ses-Sess250403AS_obj-wudwj_icephys.nwb: OK
+2026-12-16 02:41:22,287 [    INFO] [17/84] sub-Mfa210403/sub-Mfa210403_ses-Sess250403AS_obj-6dsg94_icephys.nwb: OK
+2026-12-16 02:41:22,566 [    INFO] [18/84] sub-Mfa210403/sub-Mfa210403_ses-Sess250403AS_obj-1nktpia_icephys.nwb: OK
+2026-12-16 02:41:22,889 [    INFO] [19/84] sub-Mfa210403/sub-Mfa210403_ses-Sess250403AS_obj-1hq5666_icephys.nwb: OK
+2026-12-16 02:41:23,542 [    INFO] [20/84] sub-Mfa210403/sub-Mfa210403_ses-Sess250403AS_obj-17bl3bi_icephys.nwb: OK
+2026-12-16 02:41:23,957 [    INFO] [21/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201126_obj-1tsbdsc_icephys.nwb: OK
+2026-12-16 02:41:24,102 [    INFO] [22/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201023126_obj-16olqir_icephys.nwb: OK
+2026-12-16 02:41:24,395 [    INFO] [23/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201126_obj-12i0fre_icephys.nwb: OK
+2026-12-16 02:41:24,521 [    INFO] [24/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201023126_obj-1n7bo55_icephys.nwb: OK
+2026-12-16 02:41:26,089 [    INFO] [25/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201126_obj-838ym4_icephys.nwb: OK
+2026-12-16 02:41:26,141 [    INFO] [26/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201023126_obj-15e3e16_icephys.nwb: OK
+2026-12-16 02:41:26,783 [    INFO] [27/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201126_obj-t3fiuv_icephys.nwb: OK
+2026-12-16 02:41:27,251 [    INFO] [28/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201023126_obj-1ap4tuj_icephys.nwb: OK
+2026-12-16 02:41:27,887 [    INFO] [29/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201126_obj-w9b4ds_icephys.nwb: OK
+2026-12-16 02:41:27,915 [    INFO] [30/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201023126_obj-uvslhx_icephys.nwb: OK
+2026-12-16 02:41:28,195 [    INFO] [31/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201126_obj-1qoizw2_icephys.nwb: OK
+2026-12-16 02:41:28,257 [    INFO] [32/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201126_obj-fwphyw_icephys.nwb: OK
+2026-12-16 02:41:29,691 [    INFO] [33/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201126_obj-1s3ysck_icephys.nwb: OK
+2026-12-16 02:41:30,026 [    INFO] [34/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201023126_obj-jgrzuw_icephys.nwb: OK
+2026-12-16 02:41:30,573 [    INFO] [35/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201126_obj-11eyh5v_icephys.nwb: OK
+2026-12-16 02:41:30,691 [    INFO] [36/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201023126_obj-1u56rnh_icephys.nwb: OK
+2026-12-16 02:41:31,591 [    INFO] [37/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201126_obj-rlgjzz_icephys.nwb: OK
+2026-12-16 02:41:31,837 [    INFO] [38/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201023126_obj-1i9bc2s_icephys.nwb: OK
+2026-12-16 02:41:31,961 [    INFO] [39/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201126_obj-1tuqzm9_icephys.nwb: OK
+2026-12-16 02:41:32,238 [    INFO] [40/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201023126_obj-wn6cw2_icephys.nwb: OK
+2026-12-16 02:41:33,227 [    INFO] [41/84] sub-Mfa201126/sub-Mfa201126_ses-sess-201023126_obj-t0bi1r_icephys.nwb: OK
+2026-12-16 02:41:33,553 [    INFO] [42/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-10il1l4_icephys.nwb: OK
+2026-12-16 02:41:34,221 [    INFO] [43/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904AS_obj-1ky79xo_icephys.nwb: OK
+2026-12-16 02:41:34,399 [    INFO] [44/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904AS_obj-ceurdc_icephys.nwb: OK
+2026-12-16 02:41:35,083 [    INFO] [45/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-1s2txk3_icephys.nwb: OK
+2026-12-16 02:41:35,660 [    INFO] [46/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-1fpy6du_icephys.nwb: OK
+2026-12-16 02:41:35,913 [    INFO] [47/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-1hzamhk_icephys.nwb: OK
+2026-12-16 02:41:36,112 [    INFO] [48/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-17j2vbx_icephys.nwb: OK
+2026-12-16 02:41:36,793 [    INFO] [49/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904AS_obj-1ydhi4e_icephys.nwb: OK
+2026-12-16 02:41:37,209 [    INFO] [50/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-1h8f0vp_icephys.nwb: OK
+2026-12-16 02:41:37,584 [    INFO] [51/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-zt8i6q_icephys.nwb: OK
+2026-12-16 02:41:38,323 [    INFO] [52/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904AS_obj-1tnc09p_icephys.nwb: OK
+2026-12-16 02:41:38,557 [    INFO] [53/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-194xr8x_icephys.nwb: OK
+2026-12-16 02:41:38,991 [    INFO] [54/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904AS_obj-flbag1_icephys.nwb: OK
+2026-12-16 02:41:39,855 [    INFO] [55/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904AS_obj-1lkob2k_icephys.nwb: OK
+2026-12-16 02:41:39,994 [    INFO] [56/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904AS_obj-14j4kki_icephys.nwb: OK
+2026-12-16 02:41:40,248 [    INFO] [57/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-diwa3z_icephys.nwb: OK
+2026-12-16 02:41:40,663 [    INFO] [58/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904AS_obj-opivqg_icephys.nwb: OK
+2026-12-16 02:41:41,307 [    INFO] [59/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904AS_obj-1bcj2jv_icephys.nwb: OK
+2026-12-16 02:41:41,871 [    INFO] [60/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904AS_obj-1f5h8p1_icephys.nwb: OK
+2026-12-16 02:41:42,217 [    INFO] [61/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-6nwydh_icephys.nwb: OK
+2026-12-16 02:41:42,506 [    INFO] [62/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-3jwnce_icephys.nwb: OK
+2026-12-16 02:41:43,648 [    INFO] [63/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-3wd62v_icephys.nwb: OK
+2026-12-16 02:41:44,081 [    INFO] [64/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904AS_obj-t6xhex_icephys.nwb: OK
+2026-12-16 02:41:44,114 [    INFO] [65/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-81799o_icephys.nwb: OK
+2026-12-16 02:41:44,442 [    INFO] [66/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904AS_obj-x8p67c_icephys.nwb: OK
+2026-12-16 02:41:44,834 [    INFO] [67/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-1t5vb83_icephys.nwb: OK
+2026-12-16 02:41:45,617 [    INFO] [68/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904AS_obj-1w6meet_icephys.nwb: OK
+2026-12-16 02:41:45,848 [    INFO] [69/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904AS_obj-22w7ba_icephys.nwb: OK
+2026-12-16 02:41:46,236 [    INFO] [70/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-1j3066r_icephys.nwb: OK
+2026-12-16 02:41:47,145 [    INFO] [71/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904AS_obj-1tmlevr_icephys.nwb: OK
+2026-12-16 02:41:47,619 [    INFO] [72/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904AS_obj-gf735e_icephys.nwb: OK
+2026-12-16 02:41:47,630 [    INFO] [73/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-t8ygv1_icephys.nwb: OK
+2026-12-16 02:41:48,277 [    INFO] [74/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-1w51hrn_icephys.nwb: OK
+2026-12-16 02:41:48,508 [    INFO] [75/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-kv91hc_icephys.nwb: OK
+2026-12-16 02:41:49,052 [    INFO] [76/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904HS_obj-lx27k4_icephys.nwb: OK
+2026-12-16 02:41:49,511 [    INFO] [77/84] sub-Mfa250904/sub-Mfa250904_ses-Sess250904AS_obj-7j7uo6_icephys.nwb: OK
+2026-12-16 02:41:49,748 [    INFO] [78/84] sub-Mfa201023/sub-Mfa201023_ses-sess-201023_obj-1pa4y3o_icephys.nwb: OK
+2026-12-16 02:41:50,766 [    INFO] [79/84] sub-Mfa201023/sub-Mfa201023_ses-sess-201023_obj-b0ewiw_icephys.nwb: OK
+2026-12-16 02:41:50,937 [    INFO] [80/84] sub-Mfa201023/sub-Mfa201023_ses-sess-201023_obj-meypbx_icephys.nwb: OK
+2026-12-16 02:41:51,104 [    INFO] [81/84] sub-Mfa201023/sub-Mfa201023_ses-sess-201023_obj-a8xj73_icephys.nwb: OK
+2026-12-16 02:41:51,944 [    INFO] [82/84] sub-Mfa201023/sub-Mfa201023_ses-sess-201023_obj-1igffau_icephys.nwb: OK
+2026-12-16 02:41:51,993 [    INFO] [83/84] sub-Mfa201023/sub-Mfa201023_ses-sess-201023_obj-1eq93e8_icephys.nwb: OK
+2026-12-16 02:41:52,298 [    INFO] [84/84] sub-Mfa201023/sub-Mfa201023_ses-sess-201023_obj-1h8uzvv_icephys.nwb: OK
+2026-12-16 02:41:53,386 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 84
+By severity:
+  INFO: 84
+By validator:
+  dandi: 84
+By standard:
+  DANDI-LAYOUT: 84
+2026-12-16 02:41:53,387 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.40.58Z-4106.log
+2026-12-16 02:41:54,101 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.41.54Z-23759.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
